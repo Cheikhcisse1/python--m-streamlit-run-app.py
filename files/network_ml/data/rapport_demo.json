@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-03-14T03:43:40.549262",
+  "total_samples": 200,
+  "anomaly_count": 8,
+  "anomaly_rate_pct": 4.0,
+  "avg_latency_ms": 60.05,
+  "max_latency_ms": 762.62,
+  "avg_packet_loss": 2.58,
+  "anomaly_types": {
+    "PERTE_PAQUETS_ELEVEE": 6,
+    "ANOMALIE_GENERALE": 1,
+    "CONGESTION_RESEAU": 1
+  },
+  "recommendations": [
+    {
+      "type": "PERTE_PAQUETS_ELEVEE",
+      "count": 6,
+      "actions": [
+        "Verifier les cables et connexions physiques",
+        "Controler la charge du routeur/switch",
+        "Analyser les logs du routeur pour erreurs CRC"
+      ]
+    },
+    {
+      "type": "ANOMALIE_GENERALE",
+      "count": 1,
+      "actions": [
+        "Investiguer les logs reseau",
+        "Redemarrer les equipements reseau"
+      ]
+    },
+    {
+      "type": "CONGESTION_RESEAU",
+      "count": 1,
+      "actions": [
+        "Identifier les processus consommant la bande passante",
+        "Verifier le QoS du routeur",
+        "Programmer les telechargements en heures creuses"
+      ]
+    }
+  ]
+}
